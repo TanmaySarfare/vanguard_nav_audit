@@ -1,0 +1,28 @@
+﻿Weighted Exposures
+
+Sectors
+
+S&P 500 ETF (VOO)
+
+as of 08/31/2025
+
+Sector,VOO,BENCHMARK*,"+/- WEIGHT"
+Information Technology,33.54%,33.48%,0.06%
+Financials,13.81%,13.96%,-0.15%
+Consumer Discretionary,10.56%,10.54%,0.02%
+Communication Services,10.03%,10.01%,0.02%
+Health Care,9.09%,9.08%,0.01%
+Industrials,8.47%,8.46%,0.01%
+Consumer Staples,5.21%,5.20%,0.01%
+Energy,3.03%,3.03%,0.00%
+Utilities,2.36%,2.36%,0.00%
+Real Estate,1.99%,2.00%,-0.01%
+Materials,1.90%,1.89%,0.01%
+
+* S&P 500 Index
+
+"For more information about Vanguard funds and Vanguard ETF Shares, visit advisors.vanguard.com or call 800-997-2798 to obtain a prospectus or, if available, a summary prospectus. Investment objectives, risks, charges, expenses, and other important information about a fund are contained in the prospectus; read and consider it carefully before investing."
+
+"Sector categories are based on the Global Industry Classification Standard (“GICS”), except for the “Other” category (if applicable), which includes securities that have not been provided a GICS classification as of the effective reporting period."
+
+Weighted equity exposures exclude any temporary cash investments and equity index futures. Some short-term fixed income securities are classified as cash and are excluded from the weighted bond exposures.
