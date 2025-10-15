@@ -6,6 +6,17 @@
 [![License](https://img.shields.io/badge/License-MIT-lightgrey)](LICENSE)
 
 ---
+## ⚖️ License & Attribution  
+
+© 2025 Tanmay Rajendra Sarfare. All rights reserved.  
+This project and its contents (code, documentation, and visuals) are the intellectual property of the author.  
+Unauthorized reproduction, redistribution, or commercial use of any part of this repository is strictly prohibited without prior written permission.  
+
+For academic or professional reference, please cite this repository as:  
+**Sarfare, Tanmay R. (2025). Vanguard S&P 500 ETF — Quantitative NAV Audit and Financial Accuracy Analysis. GitHub.**  
+[https://github.com/TanmaySarfare/vanguard_nav_audit](https://github.com/TanmaySarfare/vanguard_nav_audit)
+
+---
 
 ### 🧭 Overview  
 This project validates how closely a **replicated NAV** tracks the **Vanguard S&P 500 ETF (VOO)** using actual fund holdings, market data, and sector composition.  
